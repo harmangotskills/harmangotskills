@@ -117,7 +117,7 @@ I'm always open to connecting with developers, collaborating on interesting proj
   </a>
 </p>
 
----
+-----
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:7C3AED&height=120&section=footer" width="100%" />
